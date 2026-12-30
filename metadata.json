@@ -1,0 +1,6 @@
+{
+  "name": "Greenleaf Sales Report",
+  "description": "A simple, ready-to-use sales report generator for small business owners to track sales, calculate revenue and best sellers, and print or download summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
